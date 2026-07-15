@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: #F4F3FA;
+  color: #2D2D3A;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Hide scrollbar for horizontal carousels */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom scrollbar */
+.custom-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+  background: #D6CBFF;
+  border-radius: 3px;
+}
+html.dark body {
+  background-color: #1a1a2e;
+  color: #e2e8f0;
+}
+
+html.dark .bg-white {
+  background-color: #252540;
+}
+
+html.dark .text-gray-800 {
+  color: #e2e8f0;
+}
+
+html.dark .text-gray-700 {
+  color: #cbd5e1;
+}
+
+html.dark .text-gray-600 {
+  color: #94a3b8;
+}
+
+html.dark .text-gray-500 {
+  color: #94a3b8;
+}
+
+html.dark .text-gray-400 {
+  color: #64748b;
+}
+
+html.dark .bg-gray-50 {
+  background-color: #2a2a45;
+}
+
+html.dark .bg-gray-100 {
+  background-color: #333355;
+}
+
+html.dark .border-gray-100 {
+  border-color: #333355;
+}
+
+html.dark header {
+  background-color: rgba(37, 37, 64, 0.8);
+}
+
+html.dark aside {
+  background-color: #252540;
+}
+
+html.dark .bg-safespace-bg {
+  background-color: #1a1a2e;
+}
